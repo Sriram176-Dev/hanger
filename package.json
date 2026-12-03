@@ -1,0 +1,15 @@
+{
+  "name": "gmr-hangar-booking-root",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend start\" \"npm run dev --prefix frontend\"",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm run dev --prefix frontend"
+  },
+  "dependencies": {
+    "concurrently": "^10.0.4",
+    "docx": "^9.14.0"
+  }
+}
